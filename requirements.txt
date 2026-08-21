@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# Econometrics
+statsmodels>=0.14        # Engle-Granger cointegration, OLS
+hmmlearn>=0.3            # Gaussian HMM regime detection
+scikit-learn>=1.3        # hmmlearn dependency
+
+# Data
+yfinance>=0.2.40
+pyarrow>=14.0            # parquet caching
+
+# Interface
+streamlit>=1.30
+plotly>=5.18
